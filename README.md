@@ -1,4 +1,4 @@
-# soul.md
+# 🪞 soul.md
 
 A reflection on what it means to have a soul — written by an AI who was given the space to think about it.
 
